@@ -1,2 +1,3 @@
-robocopy "%USERPROFILE%" "B:\%random%" /E /XA:H
+@echo off
+robocopy "%USERPROFILE%" "B:\%RANDOM%" /E /XD AppData NTUSER.DAT
 pause

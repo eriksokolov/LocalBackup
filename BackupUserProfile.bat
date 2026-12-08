@@ -1,1 +1,2 @@
-robocopy "%USERPROFILE%" "B:\%random%\" /E /XA:H
+robocopy "%USERPROFILE%" "B:\%random%" /E /XA:H
+pause
